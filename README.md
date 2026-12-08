@@ -130,4 +130,4 @@ If you find our work useful in your research, please consider citing:
 
 ## Acknowledgments
 
-The HDiT implementation builds on R2Flow and k-diffusion. The evaluation follows R2Flow. [R2Flow](https://github.com/kazuto1011/r2flow) · [k-diffusion](https://github.com/crowsonkb/k-diffusion) · [MIT license](LICENSE)
+The HDiT implementation builds on [R2Flow](https://github.com/kazuto1011/r2flow) and [k-diffusion](https://github.com/crowsonkb/k-diffusion). The evaluation follows the R2Flow protocol.
