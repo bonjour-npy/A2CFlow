@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the A2CFlow paper."
+title: A2CFlow
+type: software
+authors:
+  - family-names: Ni
+    given-names: Peiyang
+  - family-names: Sun
+    given-names: Xiaorui
+  - family-names: Zhang
+    given-names: Lu
+  - family-names: Shen
+    given-names: Heng Tao
+  - family-names: Zhu
+    given-names: Xiaofeng
+  - family-names: Hu
+    given-names: Ping
+repository-code: https://github.com/bonjour-npy/A2CFlow
+url: https://arxiv.org/abs/2612.10841
+license: MIT
+preferred-citation:
+  type: article
+  status: in-press
+  title: "A2CFlow: Range-Aware Rectified Flow for Efficient Adverse-Weather LiDAR Restoration"
+  authors:
+    - family-names: Ni
+      given-names: Peiyang
+    - family-names: Sun
+      given-names: Xiaorui
+    - family-names: Zhang
+      given-names: Lu
+    - family-names: Shen
+      given-names: Heng Tao
+    - family-names: Zhu
+      given-names: Xiaofeng
+    - family-names: Hu
+      given-names: Ping
+  journal: IEEE Robotics and Automation Letters
+  year: 2026
+  url: https://arxiv.org/abs/2612.10841
+  notes: "In press. arXiv:2612.10841."

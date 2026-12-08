@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "a2cflow"
+version = "1.0.0"
+description = "Range-aware rectified flow for adverse-weather LiDAR restoration"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+license = {file = "LICENSE"}
+dependencies = [
+    "accelerate==0.31.0",
+    "einops==0.6.1",
+    "ema-pytorch==0.7.7",
+    "natten==0.21.5",
+    "numpy==1.24.4",
+    "POT==0.9.6.post1",
+    "scipy==1.11.1",
+    "torch==2.9.1",
+    "torchdiffeq==0.2.4",
+    "tqdm==4.66.1",
+]
+
+[project.optional-dependencies]
+eval = ["iopath", "PyYAML==6.0.3", "torchvision==0.24.1"]
+test = ["pytest>=8,<9"]
+
+[project.urls]
+Repository = "https://github.com/bonjour-npy/A2CFlow"
+Paper = "https://arxiv.org/abs/2612.10841"
+Weights = "https://github.com/bonjour-npy/A2CFlow/releases/tag/v1.0.0"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"a2cflow.flow" = ["invalid_return_calibration.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
